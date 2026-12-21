@@ -1,4 +1,4 @@
-# Hello, I'm a Technology Enthusiast
+# Hello, I'm Mohanavel N
 
 ### Aspiring Software Developer | Blockchain Enthusiast | Python Developer
 
