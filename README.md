@@ -1,4 +1,4 @@
-# Hello, I'm Mohanavel N
+# Vanakkam, I'm Mohanavel.N
 
 ### Aspiring Software Developer | Blockchain Enthusiast | Python Developer
 
@@ -47,16 +47,13 @@ I'm passionate about exploring emerging technologies and building innovative sol
 - SQL
 
 ### Python Technologies
-- Tkinter
 - Pandas
 - NumPy
-- Scikit-learn (Exploring)
 
 ### Core Computer Science
 - Object-Oriented Programming (OOP)
 - Data Structures and Algorithms (DSA)
 - Database Management Systems (DBMS)
-- Computer Networks
 - Cryptography
 
 ---
@@ -91,7 +88,7 @@ Hands-on exploration of Ethereum accounts, wallet creation, message signing, sig
 
 Exploring desktop application development with data storage, form validation and database operations.
 
-**Technologies:** Python, Tkinter, SQLite.
+**Technologies:** Python, SQLite.
 
 ---
 
