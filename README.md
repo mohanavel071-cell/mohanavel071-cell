@@ -2,7 +2,7 @@
 
 ### Aspiring Software Developer | Blockchain Enthusiast | Python Developer
 
-I'm passionate about exploring emerging technologies and building innovative solutions through programming. I enjoy learning new technologies, solving problems, and developing applications that combine software development with real-world applications.
+I'm passionate about exploring emerging technologies and building innovative solutions through programming. I enjoy learning new technologies, solving problems, and developing applications that combine software development with real world applications.
 
 ---
 
